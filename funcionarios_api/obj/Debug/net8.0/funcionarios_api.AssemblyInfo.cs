@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("funcionarios_api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+033cdfc331a1d7fc3a7af13e5550288c901f301d")]
 [assembly: System.Reflection.AssemblyProductAttribute("funcionarios_api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("funcionarios_api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,6 +1,6 @@
-﻿using funcionarios_api.Dtos;
+﻿using funcionarios_api.Dtos.FuncionarioLogin;
+using funcionarios_api.Metodos_Extensao;
 using funcionarios_api.Repositótios.Interfaces;
-using funcionarios_api.Retornos;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
@@ -12,87 +12,65 @@ namespace funcionarios_api.Controllers
     public class FuncionariosLoginController : ControllerBase
     {
         private readonly IFuncionariosLogin _funcionarios;
-
+       
         public FuncionariosLoginController(IFuncionariosLogin funcionarios)
         {
             _funcionarios = funcionarios;
         }
 
 
-        [Authorize]
+        
         [HttpGet("buscarLoginFuncionarios")]
-        public async Task<RetornoFuncionariosLogin> BuscarFuncionariosLogin()
+        [Authorize]
+        public async Task<IActionResult> BuscarFuncionariosLogin()
         {
-            RetornoFuncionariosLogin retorno = await _funcionarios.BuscarFuncionariosLogin();
+            Resposta<List<FuncionarioLoginPesquisarDto>> resposta = await _funcionarios.BuscarFuncionariosLogin();
 
-            return retorno;
+            return this.Retornos(resposta);
         }
 
 
-        [Authorize]
+        
         [HttpGet("buscarLoginFuncionario/{id}")]
-        public async Task<RetornoFuncionariosLogin> BuscarFuncionarioLogin(int id)
+        [Authorize]
+        public async Task<IActionResult> BuscarFuncionarioLogin(int id)
         {
-            RetornoFuncionariosLogin retorno = await _funcionarios.BuscarFuncionarioLogin(id);
+            Resposta<FuncionarioLoginPesquisarDto> resposta = await _funcionarios.BuscarFuncionarioLogin(id);
 
-            return retorno;
+            return this.Retornos(resposta);
         }
 
 
-        [Authorize]
+        
         [HttpPost("registrarLoginFuncionario")]
-
-        public async Task<RetornoFuncionariosLogin> RegistrarFuncionarioLogin(FuncionarioLoginRegistrar funcionario)
+        [Authorize]
+        public async Task<IActionResult> RegistrarFuncionarioLogin(FuncionarioLoginRegistrarDto funcionario)
         {
-            if (!ModelState.IsValid)
-            {
-                RetornoFuncionariosLogin retorno = new RetornoFuncionariosLogin();
+            Resposta<List<FuncionarioLoginPesquisarDto>> resposta = await _funcionarios.RegistrarFuncionarioLogin(funcionario);
 
-                retorno.Dados = null;
-                retorno.Mensagem = "Informe os dados do funcionário corretamente";
-
-                return retorno;
-            }
-            else
-            {
-                RetornoFuncionariosLogin retorno = await _funcionarios.RegistrarFuncionarioLogin(funcionario);
-
-                return retorno;
-            }
+            return this.Retornos(resposta);
         }
 
 
-        [Authorize]
+        
         [HttpPut("alterarLoginFuncionario")]
-
-        public async Task<RetornoFuncionariosLogin> AlterarFuncionarioLogin(FuncionarioLoginAlterar funcionario)
+        [Authorize]
+        public async Task<IActionResult> AlterarFuncionarioLogin(FuncionarioLoginAlterarDto funcionario)
         {
-            if (!ModelState.IsValid)
-            {
-                RetornoFuncionariosLogin retorno = new RetornoFuncionariosLogin();
+            Resposta<List<FuncionarioLoginPesquisarDto>> resposta = await _funcionarios.AlterarFuncionarioLogin(funcionario);
 
-                retorno.Dados = null;
-                retorno.Mensagem = "Informe os dados do funcionário corretamente";
-
-                return retorno;
-            }
-            else
-            {
-                RetornoFuncionariosLogin retorno = await _funcionarios.AlterarFuncionarioLogin(funcionario);
-
-                return retorno;
-            }
+            return this.Retornos(resposta);
         }
 
 
-        [Authorize]
+        
         [HttpPut("excluirLoginFuncionario/{id}")]
-
-        public async Task<RetornoFuncionariosLogin> ExcluirFuncionarioLogin(int id)
+        [Authorize]
+        public async Task<IActionResult> ExcluirFuncionarioLogin(int id)
         {
-            RetornoFuncionariosLogin retorno = await _funcionarios.ExcluirFuncionarioLogin(id);
+            Resposta<List<FuncionarioLoginPesquisarDto>> resposta = await _funcionarios.ExcluirFuncionarioLogin(id);
 
-            return retorno;
+            return this.Retornos(resposta);
         }
     }
 }

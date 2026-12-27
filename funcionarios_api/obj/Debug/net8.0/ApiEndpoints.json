@@ -9,21 +9,11 @@
     "Parameters": [
       {
         "Name": "funcionario",
-        "Type": "funcionarios_api.Dtos.FuncionarioAlterar",
+        "Type": "funcionarios_api.Dtos.Funcionario.FuncionarioAlterarDto",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": [
-      {
-        "Type": "funcionarios_api.Retornos.RetornoFuncionarios",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
+    "ReturnTypes": []
   },
   {
     "ContainingType": "funcionarios_api.Controllers.FuncionariosController",
@@ -39,17 +29,7 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": [
-      {
-        "Type": "funcionarios_api.Retornos.RetornoFuncionarios",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
+    "ReturnTypes": []
   },
   {
     "ContainingType": "funcionarios_api.Controllers.FuncionariosController",
@@ -59,17 +39,7 @@
     "IsController": true,
     "Order": 0,
     "Parameters": [],
-    "ReturnTypes": [
-      {
-        "Type": "funcionarios_api.Retornos.RetornoFuncionarios",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
+    "ReturnTypes": []
   },
   {
     "ContainingType": "funcionarios_api.Controllers.FuncionariosController",
@@ -85,17 +55,7 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": [
-      {
-        "Type": "funcionarios_api.Retornos.RetornoFuncionarios",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
+    "ReturnTypes": []
   },
   {
     "ContainingType": "funcionarios_api.Controllers.FuncionariosController",
@@ -107,21 +67,11 @@
     "Parameters": [
       {
         "Name": "funcionario",
-        "Type": "funcionarios_api.Dtos.FuncionarioRegistrar",
+        "Type": "funcionarios_api.Dtos.Funcionario.FuncionarioRegistrarDto",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": [
-      {
-        "Type": "funcionarios_api.Retornos.RetornoFuncionarios",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
+    "ReturnTypes": []
   },
   {
     "ContainingType": "funcionarios_api.Controllers.FuncionariosLoginController",
@@ -133,21 +83,11 @@
     "Parameters": [
       {
         "Name": "funcionario",
-        "Type": "funcionarios_api.Dtos.FuncionarioLoginAlterar",
+        "Type": "funcionarios_api.Dtos.FuncionarioLogin.FuncionarioLoginAlterarDto",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": [
-      {
-        "Type": "funcionarios_api.Retornos.RetornoFuncionariosLogin",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
+    "ReturnTypes": []
   },
   {
     "ContainingType": "funcionarios_api.Controllers.FuncionariosLoginController",
@@ -163,17 +103,7 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": [
-      {
-        "Type": "funcionarios_api.Retornos.RetornoFuncionariosLogin",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
+    "ReturnTypes": []
   },
   {
     "ContainingType": "funcionarios_api.Controllers.FuncionariosLoginController",
@@ -183,17 +113,7 @@
     "IsController": true,
     "Order": 0,
     "Parameters": [],
-    "ReturnTypes": [
-      {
-        "Type": "funcionarios_api.Retornos.RetornoFuncionariosLogin",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
+    "ReturnTypes": []
   },
   {
     "ContainingType": "funcionarios_api.Controllers.FuncionariosLoginController",
@@ -209,17 +129,7 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": [
-      {
-        "Type": "funcionarios_api.Retornos.RetornoFuncionariosLogin",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
+    "ReturnTypes": []
   },
   {
     "ContainingType": "funcionarios_api.Controllers.FuncionariosLoginController",
@@ -231,21 +141,11 @@
     "Parameters": [
       {
         "Name": "funcionario",
-        "Type": "funcionarios_api.Dtos.FuncionarioLoginRegistrar",
+        "Type": "funcionarios_api.Dtos.FuncionarioLogin.FuncionarioLoginRegistrarDto",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": [
-      {
-        "Type": "funcionarios_api.Retornos.RetornoFuncionariosLogin",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
+    "ReturnTypes": []
   },
   {
     "ContainingType": "funcionarios_api.Controllers.LoginController",
@@ -257,20 +157,10 @@
     "Parameters": [
       {
         "Name": "login",
-        "Type": "funcionarios_api.Dtos.FuncionarioLogin",
+        "Type": "funcionarios_api.Dtos.FuncionarioLogin.LoginDto",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": [
-      {
-        "Type": "funcionarios_api.Retornos.RetornoLogin",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
+    "ReturnTypes": []
   }
 ]

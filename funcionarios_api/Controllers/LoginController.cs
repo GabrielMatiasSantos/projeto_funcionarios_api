@@ -1,8 +1,8 @@
 ﻿using funcionarios_api.Banco_de_dados;
-using funcionarios_api.Dtos;
+using funcionarios_api.Dtos.FuncionarioLogin;
+using funcionarios_api.Metodos_Extensao;
 using funcionarios_api.Repositótios;
 using funcionarios_api.Repositótios.Interfaces;
-using funcionarios_api.Retornos;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
@@ -23,11 +23,11 @@ namespace funcionarios_api.Controllers
         
         [HttpPost("FuncionárioLogin")]
 
-        public async Task<RetornoLogin> Login([FromBody]FuncionarioLogin login)
+        public async Task<IActionResult> Login([FromBody]LoginDto login)
         {
-            RetornoLogin retorno = await _login.Login(login);
+            Resposta<string> resposta = await _login.Login(login);
 
-            return retorno;
+            return this.Retornos(resposta);
         }
     }
 }

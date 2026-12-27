@@ -12,24 +12,7 @@
         ],
         "responses": {
           "200": {
-            "description": "OK",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionarios"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionarios"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionarios"
-                }
-              }
-            }
+            "description": "OK"
           },
           "401": {
             "description": "Unauthorized"
@@ -63,24 +46,7 @@
         ],
         "responses": {
           "200": {
-            "description": "OK",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionarios"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionarios"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionarios"
-                }
-              }
-            }
+            "description": "OK"
           },
           "401": {
             "description": "Unauthorized"
@@ -105,41 +71,24 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/FuncionarioRegistrar"
+                "$ref": "#/components/schemas/FuncionarioRegistrarDto"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/FuncionarioRegistrar"
+                "$ref": "#/components/schemas/FuncionarioRegistrarDto"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/FuncionarioRegistrar"
+                "$ref": "#/components/schemas/FuncionarioRegistrarDto"
               }
             }
           }
         },
         "responses": {
           "200": {
-            "description": "OK",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionarios"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionarios"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionarios"
-                }
-              }
-            }
+            "description": "OK"
           },
           "401": {
             "description": "Unauthorized"
@@ -164,41 +113,24 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/FuncionarioAlterar"
+                "$ref": "#/components/schemas/FuncionarioAlterarDto"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/FuncionarioAlterar"
+                "$ref": "#/components/schemas/FuncionarioAlterarDto"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/FuncionarioAlterar"
+                "$ref": "#/components/schemas/FuncionarioAlterarDto"
               }
             }
           }
         },
         "responses": {
           "200": {
-            "description": "OK",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionarios"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionarios"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionarios"
-                }
-              }
-            }
+            "description": "OK"
           },
           "401": {
             "description": "Unauthorized"
@@ -232,24 +164,7 @@
         ],
         "responses": {
           "200": {
-            "description": "OK",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionarios"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionarios"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionarios"
-                }
-              }
-            }
+            "description": "OK"
           },
           "401": {
             "description": "Unauthorized"
@@ -272,24 +187,7 @@
         ],
         "responses": {
           "200": {
-            "description": "OK",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionariosLogin"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionariosLogin"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionariosLogin"
-                }
-              }
-            }
+            "description": "OK"
           },
           "401": {
             "description": "Unauthorized"
@@ -323,24 +221,7 @@
         ],
         "responses": {
           "200": {
-            "description": "OK",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionariosLogin"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionariosLogin"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionariosLogin"
-                }
-              }
-            }
+            "description": "OK"
           },
           "401": {
             "description": "Unauthorized"
@@ -365,41 +246,24 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/FuncionarioLoginRegistrar"
+                "$ref": "#/components/schemas/FuncionarioLoginRegistrarDto"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/FuncionarioLoginRegistrar"
+                "$ref": "#/components/schemas/FuncionarioLoginRegistrarDto"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/FuncionarioLoginRegistrar"
+                "$ref": "#/components/schemas/FuncionarioLoginRegistrarDto"
               }
             }
           }
         },
         "responses": {
           "200": {
-            "description": "OK",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionariosLogin"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionariosLogin"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionariosLogin"
-                }
-              }
-            }
+            "description": "OK"
           },
           "401": {
             "description": "Unauthorized"
@@ -424,41 +288,24 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/FuncionarioLoginAlterar"
+                "$ref": "#/components/schemas/FuncionarioLoginAlterarDto"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/FuncionarioLoginAlterar"
+                "$ref": "#/components/schemas/FuncionarioLoginAlterarDto"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/FuncionarioLoginAlterar"
+                "$ref": "#/components/schemas/FuncionarioLoginAlterarDto"
               }
             }
           }
         },
         "responses": {
           "200": {
-            "description": "OK",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionariosLogin"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionariosLogin"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionariosLogin"
-                }
-              }
-            }
+            "description": "OK"
           },
           "401": {
             "description": "Unauthorized"
@@ -492,24 +339,7 @@
         ],
         "responses": {
           "200": {
-            "description": "OK",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionariosLogin"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionariosLogin"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoFuncionariosLogin"
-                }
-              }
-            }
+            "description": "OK"
           },
           "401": {
             "description": "Unauthorized"
@@ -534,41 +364,24 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/FuncionarioLogin"
+                "$ref": "#/components/schemas/LoginDto"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/FuncionarioLogin"
+                "$ref": "#/components/schemas/LoginDto"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/FuncionarioLogin"
+                "$ref": "#/components/schemas/LoginDto"
               }
             }
           }
         },
         "responses": {
           "200": {
-            "description": "OK",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoLogin"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoLogin"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RetornoLogin"
-                }
-              }
-            }
+            "description": "OK"
           }
         }
       }
@@ -589,7 +402,7 @@
         "type": "integer",
         "format": "int32"
       },
-      "FuncionarioAlterar": {
+      "FuncionarioAlterarDto": {
         "required": [
           "cpf",
           "dataAdmissao",
@@ -640,117 +453,9 @@
         },
         "additionalProperties": false
       },
-      "FuncionarioExibir": {
-        "type": "object",
-        "properties": {
-          "id": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "nome": {
-            "type": "string",
-            "nullable": true
-          },
-          "cpf": {
-            "type": "string",
-            "nullable": true
-          },
-          "telefone": {
-            "type": "string",
-            "nullable": true
-          },
-          "email": {
-            "type": "string",
-            "nullable": true
-          },
-          "dataNascimento": {
-            "type": "string",
-            "format": "date"
-          },
-          "dataAdmissao": {
-            "type": "string",
-            "format": "date"
-          },
-          "departamento": {
-            "$ref": "#/components/schemas/DepartamentosEnum"
-          }
-        },
-        "additionalProperties": false
-      },
-      "FuncionarioLogin": {
+      "FuncionarioLoginAlterarDto": {
         "required": [
-          "email",
-          "senha"
-        ],
-        "type": "object",
-        "properties": {
-          "email": {
-            "minLength": 1,
-            "type": "string"
-          },
-          "senha": {
-            "minLength": 1,
-            "type": "string"
-          }
-        },
-        "additionalProperties": false
-      },
-      "FuncionarioLoginAlterar": {
-        "required": [
-          "email",
-          "id",
-          "senha"
-        ],
-        "type": "object",
-        "properties": {
-          "id": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "email": {
-            "minLength": 1,
-            "type": "string"
-          },
-          "senha": {
-            "minLength": 8,
-            "type": "string"
-          },
-          "confirmarSenha": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
-      "FuncionarioLoginExibir": {
-        "type": "object",
-        "properties": {
-          "id": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "nome": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "email": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "senhaSalt": {
-            "type": "string",
-            "format": "byte",
-            "nullable": true
-          },
-          "senhaHash": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
-      "FuncionarioLoginRegistrar": {
-        "required": [
+          "confirmarSenha",
           "email",
           "senha"
         ],
@@ -772,7 +477,31 @@
         },
         "additionalProperties": false
       },
-      "FuncionarioRegistrar": {
+      "FuncionarioLoginRegistrarDto": {
+        "required": [
+          "confirmarSenha",
+          "email",
+          "senha"
+        ],
+        "type": "object",
+        "properties": {
+          "email": {
+            "minLength": 1,
+            "type": "string",
+            "format": "email"
+          },
+          "senha": {
+            "minLength": 8,
+            "type": "string"
+          },
+          "confirmarSenha": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "FuncionarioRegistrarDto": {
         "required": [
           "cpf",
           "dataAdmissao",
@@ -818,50 +547,21 @@
         },
         "additionalProperties": false
       },
-      "RetornoFuncionarios": {
+      "LoginDto": {
+        "required": [
+          "email",
+          "senha"
+        ],
         "type": "object",
         "properties": {
-          "dados": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/FuncionarioExibir"
-            },
-            "nullable": true
+          "email": {
+            "minLength": 1,
+            "type": "string",
+            "format": "email"
           },
-          "mensagem": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
-      "RetornoFuncionariosLogin": {
-        "type": "object",
-        "properties": {
-          "dados": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/FuncionarioLoginExibir"
-            },
-            "nullable": true
-          },
-          "mensagem": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
-      "RetornoLogin": {
-        "type": "object",
-        "properties": {
-          "mensagem": {
-            "type": "string",
-            "nullable": true
-          },
-          "token": {
-            "type": "string",
-            "nullable": true
+          "senha": {
+            "minLength": 1,
+            "type": "string"
           }
         },
         "additionalProperties": false

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "o2IeYIAKrgM=",
+  "dgSpecHash": "ToaktbY3jeA=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Gabriel\\Desktop\\funcionarios_api\\funcionarios_api\\funcionarios_api.csproj",
+  "projectFilePath": "C:\\Users\\Gabriel\\Documents\\Projetos\\C#\\Asp.Net Web API\\funcionarios_api\\funcionarios_api\\funcionarios_api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Gabriel\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\Gabriel\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

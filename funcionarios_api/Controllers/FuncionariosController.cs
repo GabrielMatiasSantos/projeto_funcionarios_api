@@ -1,6 +1,6 @@
-﻿using funcionarios_api.Dtos;
+﻿using funcionarios_api.Dtos.Funcionario;
+using funcionarios_api.Metodos_Extensao;
 using funcionarios_api.Repositótios.Interfaces;
-using funcionarios_api.Retornos;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
@@ -20,82 +20,57 @@ namespace funcionarios_api.Controllers
         }
 
 
-        [Authorize]
+        
         [HttpGet("buscarFuncionarios")]
-
-        public async Task<RetornoFuncionarios> BuscarFuncionarios()
+        [Authorize]
+        public async Task<IActionResult> BuscarFuncionarios()
         {
-            RetornoFuncionarios retorno = await _funcionarios.BuscarFuncionarios();
+            Resposta<List<FuncionarioPesquisarDto>> resposta = await _funcionarios.BuscarFuncionarios();
 
-            return retorno;
+            return this.Retornos(resposta);
         }
 
 
-        [Authorize]
         [HttpGet("buscarFuncionario/{id}")]
-
-        public async Task<RetornoFuncionarios> BuscarFuncionario(int id)
+        [Authorize]
+        public async Task<IActionResult> BuscarFuncionario(int id)
         {
-            RetornoFuncionarios retorno = await _funcionarios.BuscarFuncionario(id);
+            Resposta<FuncionarioPesquisarDto> resposta = await _funcionarios.BuscarFuncionario(id);
 
-            return retorno;
+            return this.Retornos(resposta);
         }
 
 
-        [Authorize]
+        
         [HttpPost("registrarFuncionario")]
-
-        public async Task<RetornoFuncionarios> RegistrarFuncionario(FuncionarioRegistrar funcionario)
+        [Authorize]
+        public async Task<IActionResult> RegistrarFuncionario(FuncionarioRegistrarDto funcionario)
         {
-            if (!ModelState.IsValid)
-            {
-                RetornoFuncionarios retorno = new RetornoFuncionarios();
+            Resposta<List<FuncionarioPesquisarDto>> resposta = await _funcionarios.RegistrarFuncionario(funcionario);
 
-                retorno.Dados = null;
-                retorno.Mensagem = "Informe os dados do funcionário corretamente";
-
-                return retorno;
-            }
-            else
-            {
-                RetornoFuncionarios retorno = await _funcionarios.RegistrarFuncionario(funcionario);
-
-                return retorno;
-            }
+            return this.Retornos(resposta);
         }
 
 
-        [Authorize]
+        
         [HttpPut("alterarFuncionario")]
-
-        public async Task<RetornoFuncionarios> AlterarFuncionario(FuncionarioAlterar funcionario)
+        [Authorize]
+        public async Task<IActionResult> AlterarFuncionario(FuncionarioAlterarDto funcionario)
         {
-            if (!ModelState.IsValid)
-            {
-                RetornoFuncionarios retorno = new RetornoFuncionarios();
+            Resposta<List<FuncionarioPesquisarDto>> resposta = await _funcionarios.AlterarFuncionario(funcionario);
 
-                retorno.Dados = null;
-                retorno.Mensagem = "Informe os dados do funcionário corretamente";
-
-                return retorno;
-            }
-            else
-            {
-                RetornoFuncionarios retorno = await _funcionarios.AlterarFuncionario(funcionario);
-
-                return retorno;
-            }
+            return this.Retornos(resposta);
         }
 
 
-        [Authorize]
+        
         [HttpDelete("excluirFuncionario/{id}")]
-
-        public async Task<RetornoFuncionarios> ExcluirFuncionario(int id)
+        [Authorize]
+        public async Task<IActionResult> ExcluirFuncionario(int id)
         {
-            RetornoFuncionarios retorno = await _funcionarios.ExcluirFuncionario(id);
+            Resposta<List<FuncionarioPesquisarDto>> resposta = await _funcionarios.ExcluirFuncionario(id);
 
-            return retorno;
+            return this.Retornos(resposta);
         }
     }
 }

@@ -10,7 +10,7 @@ namespace funcionarios_api.Models
 
         public int Email { get; set; }
 
-        public FuncionarioModel Funcionario { get; set; }
+        public FuncionarioModel? Funcionario { get; set; }
 
         public byte[] SenhaSalt { get; set; }
 
