@@ -14,7 +14,7 @@ Outros detalhes:
 
     .Armazenamento da senha feitas com Salt e Hash (SHA-256)
   
-    .Algorítmo de assinatura usado em JSON Web Token: HMAC-SHA256
+    .Algoritmo de assinatura usado em JSON Web Token: HMAC-SHA256
 
 
 
